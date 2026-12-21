@@ -36,7 +36,7 @@ class HeaderSection extends HTMLElement {
               <a href="https://www.linkedin.com/in/kristopher-manalo/"
                 class="portfolio-link">LinkedIn</a>
               <!--<a href="#" class="portfolio-link">Twitter / X</a> -->
-              <a href="resumes/2026-11-16.pdf"
+              <a href="resumes/2026-12-21.pdf"
                 class="portfolio-link">Resume/CV</a>
               <a href="/misc/"
                 class="portfolio-link">Archive</a>

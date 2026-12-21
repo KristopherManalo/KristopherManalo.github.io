@@ -1,6 +1,7 @@
 import * as monaco from "monaco-editor";
 import EditorWorker from
-    "monaco-editor/editor/editor.worker?worker";
+    // "monaco-editor/editor/editor.worker?worker";
+    "monaco-editor/esm/vs/editor/editor.worker?worker";
 
 import { parse } from "./core/parser"
 import { LANGUAGE_ID } from "./language";
