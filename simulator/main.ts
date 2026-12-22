@@ -19,6 +19,18 @@ import {
 import { Status } from "./status"
 import { fetchGlobalCount, flushInstructionCount, initializeStats } from "./stats";
 
+declare global {
+  interface Window {
+    MonacoEnvironment: {
+      getWorker(
+        workerId: string,
+        label: string
+      ): Worker;
+    }
+  }
+}
+
+
 initializeStats();
 
 setInterval(() => {
@@ -31,7 +43,8 @@ document.addEventListener("visibilitychange", () => {
     }
 });
 
-self.MonacoEnvironment = {
+// self.MonacoEnvironment = {
+window.MonacoEnvironment = {
   getWorker() {
     return new EditorWorker();
   },
